@@ -11,3 +11,5 @@ Thumbs.db
 # Specific files
 #---------------------------------
 Changelog.md
+config.bat
+node_modules
