@@ -12,3 +12,5 @@ Thumbs.db
 #---------------------------------
 Changelog.md
 website
+config.bat
+node_modules
